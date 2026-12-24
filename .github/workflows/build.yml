@@ -1,0 +1,16 @@
+name: Build chatik.exe
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pyinstaller
+      - run: pyinstaller --onefile --noconsole --name chatik --icon chatik.ico --add-data "chatik.ico;." --add-data "fonts;fonts" --collect-all curl_cffi main.py
+      - uses: actions/upload-artifact@v5
+        with:
+          name: chatik-v0.5
+          path: dist/chatik.exe
