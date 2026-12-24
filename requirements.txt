@@ -1,0 +1,4 @@
+PySide6
+requests
+websocket-client
+curl_cffi
