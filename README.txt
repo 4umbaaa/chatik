@@ -1,4 +1,4 @@
-chatik v0.5
+chatik v0.8
 
 ENGLISH
 Twitch, YouTube and Kick chat on top of other windows. Windows 10/11.
