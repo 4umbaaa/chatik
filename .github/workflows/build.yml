@@ -12,5 +12,5 @@ jobs:
       - run: pyinstaller --onefile --noconsole --name chatik --icon chatik.ico --add-data "chatik.ico;." --add-data "fonts;fonts" --collect-all curl_cffi main.py
       - uses: actions/upload-artifact@v5
         with:
-          name: chatik-v0.5
+          name: chatik-v0.8
           path: dist/chatik.exe
